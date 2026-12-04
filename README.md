@@ -5,33 +5,36 @@ bringing coding agents to the screens we carry every day.
 
 [Website](https://madogiwa.work/?page=characters&character=takosan) · [X / @K9i_apps](https://x.com/K9i_apps)
 
-## CC Pocket
+## Sozoro
 
-**Your agents. In your pocket.**
+**The self-hosted, mobile-first ADE.** *(formerly CC Pocket)*
 
-Codex and Claude in a chat UI made for your phone. Start a task, approve the next
-step, and review the result. Pick up the same work on your tablet or Mac.
+Codex, Claude, and Antigravity in a chat UI made for your phone. Start a task, approve
+the next step, review the Git diff, and pick up the same session on your tablet or Mac.
 
-<a href="https://k9i-0.github.io/ccpocket/install/">
-  <img src="https://raw.githubusercontent.com/K9i-0/ccpocket/main/docs/images/screenshots.png" alt="CC Pocket: chat, approvals, image generation, and video playback on iPhone" width="100%">
+<a href="https://sozoro.k9i.app/">
+  <img src="https://raw.githubusercontent.com/K9i-0/sozoro/main/docs/images/screenshots.png" alt="Sozoro screenshots on iPhone" width="100%">
 </a>
 
-- **One session, one room.** Messages, questions, and approvals stay together.
-- **Phone to desktop.** Continue the same sessions on iPhone, iPad, Android, and macOS.
-- **Built for weak connections.** Queue messages offline and catch up when you reconnect.
-- **Media in the conversation.** Generate images with Codex Imagegen and play video or audio in the app.
+- **One session, one room.** Prompts, replies, questions, and approvals stay together.
+- **Phone to desktop.** Continue the same sessions on iPhone, iPad, Android, and macOS. Larger screens open into a 3-pane view with chat, files, and Git changes.
+- **Review and ship.** Inspect code and image diffs, commit, push, and split parallel work into git worktrees.
+- **Built for weak connections.** Messages wait while you are offline and resend when you reconnect.
 
-Agents run on your own machine through the Bridge Server. Free to use and open source.
+Agents run on your own machine through the Bridge Server. Free to use and open source (MIT).
 
-[**Explore CC Pocket →**](https://k9i-0.github.io/ccpocket/install/) ·
-[Source](https://github.com/K9i-0/ccpocket) ·
+[**Explore Sozoro →**](https://sozoro.k9i.app/) ·
+[Source](https://github.com/K9i-0/sozoro) ·
 [App Store](https://apps.apple.com/app/id6759188790) ·
 [Google Play](https://play.google.com/store/apps/details?id=com.k9i.ccpocket) ·
-[macOS](https://github.com/K9i-0/ccpocket/releases?q=macos)
+[Mac](https://sozoro.k9i.app/mac)
 
-[![CC Pocket stars](https://img.shields.io/github/stars/K9i-0/ccpocket?style=flat&label=CC%20Pocket&color=9bddc5&labelColor=17201d)](https://github.com/K9i-0/ccpocket/stargazers)
+[![Sozoro stars](https://img.shields.io/github/stars/K9i-0/sozoro?style=flat&label=Sozoro&color=9bddc5&labelColor=17201d)](https://github.com/K9i-0/sozoro/stargazers)
 
 ## Flutter & Dart
 
 I also publish packages for Flutter and Dart.
+
+- [**markdown_kit**](https://github.com/K9i-0/markdown_kit) — Markdown for AI chat in Flutter. Holds half-written syntax while a reply streams, and keeps text selection across blocks while the list scrolls.
+
 [Browse my packages on pub.dev →](https://pub.dev/publishers/k9i.app/packages)
