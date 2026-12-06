@@ -3,7 +3,7 @@
 I build open-source developer tools and mobile apps. Currently focused on
 bringing coding agents to the screens we carry every day.
 
-[Website](https://madogiwa.work/?page=characters&character=takosan) · [X / @K9i_apps](https://x.com/K9i_apps)
+[Website](https://k9i.app/) · [X / @K9i_apps](https://x.com/K9i_apps)
 
 ## Sozoro
 
